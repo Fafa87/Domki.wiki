@@ -1,0 +1,3 @@
+Pierwsza i najważniejsza mechanika, to walka pomiędzy armiami. Armia o liczebności X zadaje 0.3 * X - obrażeń na sekundę, przy czym straty są w pierwszej kolejności odejmowane od tarczy wroga, a dopiero w następnej kolejności od liczebności. Efekt tego zabiegu to bardzo szybkie rozstrzyganie nierównych walk oraz w miarę szybkie rozstrzyganie równych walk. Niezalecane jest atakowanie wieloma słabszymi armiami, a zalecany jest atak większą siłą.
+
+Kolejna mechanika to system punktów kontrolnych umożliwiający zautomatyzowanie pewnych rozkazów. Punkt kontrolny ustawia się poprzez co najmniej trzykrotne kliknięcie na domek wroga lub własny, w krótkim odstępie czasu.
