@@ -9,7 +9,7 @@ Druga z budowli, to fort, czyli budowla obronna. Zwiększa ona siłę ludków po
 Trzecia budowla, to zbrojownia, która zwiększa żywotność wszystkich wojsk. Każdy poziom zbrojowni zwiększa żywotność wojsk o 10 punktów procentowych.
 ![Zbrojownia](Grafika/rycerze_hd/zbrojownia_5.png)
 
-Czwarta z sześciu budowli, to wieża, druga budowla obronna. Wieża nie zwiększa siły stacjonujących wojsk - jak robi to fort, ale prowadzi ostrzał zbliżających się wrogich oddziałów. 
+Czwarta z sześciu budowli, to wieża, druga budowla obronna. Wieża nie zwiększa siły stacjonujących wojsk - jak robi to fort, ale prowadzi ostrzał zbliżających się wrogich oddziałów. Zadaje ona obrażenia równe 16 procent liczebności na poziom wieży.
 ![Wieża](Grafika/rycerze_hd/wieza_5.png)
 
 Piąta i przedostatnia z budowli, to stajnia, czyli budynek zwiększający szybkość wojsk o 10 punktów procentowych na poziom.
