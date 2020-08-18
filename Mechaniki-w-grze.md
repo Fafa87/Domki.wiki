@@ -1,3 +1,5 @@
-Pierwsza i najważniejsza mechanika, to walka pomiędzy armiami. Armia o liczebności X zadaje 0.3 * X - obrażeń na sekundę, przy czym straty są w pierwszej kolejności odejmowane od tarczy wroga, a dopiero w następnej kolejności od liczebności. Efekt tego zabiegu to bardzo szybkie rozstrzyganie nierównych walk oraz w miarę szybkie rozstrzyganie równych walk. Niezalecane jest atakowanie wieloma słabszymi armiami, a zalecany jest atak większą siłą.
+W grze funkcjonuje system dróg, który umożliwia kontrolę przepływu wojsk. Aby dostać się z jednej lokacji do drugiej trzeba pokonać napotkane armie. 
 
-Kolejna mechanika to system punktów kontrolnych umożliwiający zautomatyzowanie pewnych rozkazów. Punkt kontrolny ustawia się poprzez co najmniej trzykrotne kliknięcie na domek wroga lub własny, w krótkim odstępie czasu.
+Walka pomiędzy jest tak skonstruowana, aby trwała maksymalnie parę sekund przy dużej szybkości gry. Zarówno w walce armii, jak i przy zdobywaniu lokacji kluczowe jest posiadanie odpowiedniej liczby zbrojowni, które znacznie zmniejszają straty wojsk.
+
+Granie może wymagać dużej liczby kliknięć myszką, dlatego jest system punktów kontrolnych, który optymalizuje klikanie poprzez automatyczne powtarzanie pewnych rozkazów.
