@@ -1,8 +1,6 @@
 W grze jest 6 typów budowli.
 
 Pierwsza z nich to miasto, czyli lokacja produkująca ludków. Miasto N-tego poziomu produkuje N ludków na sekundę (w zależności od szybkości gry).
-<img src="https://github.com/Fafa87/Domki/blob/master/Grafika/rycerze_hd/miasto_5.png" style="width=100 height=100"/>
-
 ![Miasto](https://github.com/Fafa87/Domki/blob/master/Grafika/rycerze_hd/miasto_5.png)
 
 Druga z budowli, to fort, czyli budowla obronna. Zwiększa ona siłę ludków podczas obrony, tzn. aby zdobyć fort N-tego poziomu, w którym stacjonuje K ludków potrzeba ponad N * K ludków.
