@@ -1,0 +1,1 @@
+Punkty kontrolne pozwalają na automatyzację wydawanych rozkazów.
