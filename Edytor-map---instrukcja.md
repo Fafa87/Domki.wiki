@@ -1,0 +1,1 @@
+Edytor pozwala na tworzenie map.
