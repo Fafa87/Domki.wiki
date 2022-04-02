@@ -16,6 +16,9 @@ Tworzenie dróg polega na wciśnięciu klawisza Alt i wybraniu dwóch łączonyc
 
 Usuwanie domków odbywa się, gdy wybierzemy domek na planszy i naciśniemy klawisz Backspace.
 
+Jeśli chcemy odtworzyć w edytorze jakąś mapę to musimy nacisnąć klawisze Control oraz O i wybrać w eksplorerze odpowiedni plik.
+Do zapisu obecnego stanu planszy do pliku używamy klawiszy Control oraz S i wybieramy nazwę oraz folder docelowy.
+
 
  
       
