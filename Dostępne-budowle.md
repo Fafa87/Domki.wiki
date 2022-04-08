@@ -18,4 +18,4 @@ Piąta i przedostatnia z budowli, to stajnia, czyli budynek zwiększający szybk
 Ostatnia budowla, to pole, które jest budowlą 0 poziomu.
 ![Pole](https://github.com/Fafa87/Domki/blob/master/Grafika/rycerze_hd/pole.png)
 
-
+![Opis](https://drive.google.com/file/d/1guucHGM7x-yhyuqHMW-MZQfD3kDs2jee/view?usp=sharing)
